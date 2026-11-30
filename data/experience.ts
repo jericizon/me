@@ -5,9 +5,9 @@ export const experiences: Experience[] = [
     id: 'cloudstaff',
     role: 'Senior Software Engineer',
     company: 'Cloudstaff',
-    period: 'Apr 2024 - Present',
+    period: 'Apr 2024 - Nov 2026',
     summary:
-      'SLA-driven Laravel systems for a confidential Australian client, across AWS, Azure, Kinsta and Ploi.',
+      'SLA-driven Laravel systems for a confidential Australian client that ends November 2026, across AWS, Azure, Kinsta and Ploi.',
     highlights: [
       'Develop and maintain SLA-driven Laravel systems, upholding 99.9% uptime',
       'Deliver high-priority features across multiple projects under tight timelines',

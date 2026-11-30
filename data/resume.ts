@@ -102,8 +102,8 @@ export const resumeData: ResumeData = {
       id: 'cloudstaff',
       role: 'Senior Software Engineer',
       company: 'Cloudstaff',
-      location: 'Remote · Confidential Australian Client',
-      period: 'April 2024 - Present',
+      location: 'Remote · Confidential Australian Client that ends November 2026',
+      period: 'April 2024 - November 2026',
       highlights: [
         'Develop and maintain SLA-driven Laravel systems for a confidential Australian client, consistently upholding 99.9% uptime across production applications.',
         'Deliver high-priority features across multiple simultaneous projects under tight timelines, collaborating asynchronously with distributed, fully remote engineering teams.',
