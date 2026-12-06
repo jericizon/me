@@ -5,7 +5,7 @@ import { experiences } from '~/data/experience'
 <template>
   <section
     id="experience"
-    class="scroll-mt-20 py-20 md:py-28"
+    class="ownership-journey scroll-mt-20 py-20 md:py-28"
     aria-label="Experience"
   >
     <AppContainer>
@@ -15,14 +15,18 @@ import { experiences } from '~/data/experience'
         subtitle="Senior roles spanning product engineering, backend architecture and cloud operations."
       />
 
-      <ol class="relative mt-12 flex flex-col gap-10 border-l border-surface-border pl-8">
-        <li
-          v-for="job in experiences"
+      <ol class="relative mt-12 flex flex-col gap-10 pl-8">
+        <span class="absolute bottom-3 left-[5px] top-3 w-px bg-gradient-to-b from-accent via-surface-border to-surface-border" aria-hidden="true" />
+        <StoryReveal
+          v-for="(job, index) in experiences"
           :key="job.id"
+          tag="li"
+          :delay="index * 70"
+          :y="14"
           class="relative flex flex-col gap-3"
         >
           <span
-            class="absolute -left-[37px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-accent bg-base"
+            class="absolute -left-[37px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-accent bg-base shadow-[0_0_0_4px_rgb(var(--color-base))]"
             aria-hidden="true"
           />
 
@@ -58,7 +62,7 @@ import { experiences } from '~/data/experience'
               {{ tech }}
             </span>
           </div>
-        </li>
+        </StoryReveal>
       </ol>
     </AppContainer>
   </section>

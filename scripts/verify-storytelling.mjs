@@ -47,6 +47,9 @@ assertGeneratedIncludes('LunchOnline')
 assertGeneratedIncludes('View full case study')
 assertGeneratedIncludes('Systems, not isolated features')
 assertGeneratedIncludes('capability-chapter')
+assertGeneratedIncludes('ownership-journey')
+assertGeneratedIncludes('workflow-pipeline')
+assertGeneratedIncludes('Start the next build')
 
 if (failures.length) {
   console.error('storytelling verification failed:')

@@ -3,10 +3,12 @@ const props = withDefaults(
   defineProps<{
     delay?: number
     y?: number
+    tag?: string
   }>(),
   {
     delay: 0,
     y: 16,
+    tag: 'div',
   },
 )
 
@@ -53,12 +55,13 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div
+  <component
+    :is="tag"
     ref="element"
     class="story-reveal"
     :class="{ 'is-enhanced': enhanced, 'is-visible': visible }"
     :style="revealStyle"
   >
     <slot />
-  </div>
+  </component>
 </template>
