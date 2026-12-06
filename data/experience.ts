@@ -12,7 +12,7 @@ export const experiences: Experience[] = [
       'Developed and maintained SLA-driven Laravel systems, upholding 99.9% uptime',
       'Delivered high-priority features across multiple projects under tight timelines',
       'Integrated Next.js and Gatsby frontends with decoupled Laravel REST APIs and asynchronous queue pipelines',
-      'Implemented client-requested accessibility, search and performance improvements across SLA-backed platforms',
+      'Implemented client-requested accessibility, database full-text search and performance improvements across SLA-backed platforms',
       'Managed infrastructure deployments on AWS, Azure, Kinsta and Ploi',
       'Applied AI-assisted engineering workflows (Claude Code, Codex, MCP)',
     ],

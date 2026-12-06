@@ -23,7 +23,7 @@ export const projects: Project[] = [
       { id: 'extract', label: 'AI Extraction', description: 'Claude Workflow' },
       { id: 'validate', label: 'Validation', description: 'Tests / AI Review / Smoke Checks' },
       { id: 'json', label: 'Toll Matrix JSON', description: 'Fixed Schema' },
-      { id: 'app', label: 'Nuxt', description: 'Calculator / SSR' },
+      { id: 'app', label: 'Nuxt / Cloudflare', description: 'Calculator / Edge' },
     ],
     caseStudy: {
       problem: [
@@ -87,8 +87,7 @@ export const projects: Project[] = [
       { id: 'app', label: 'Nuxt 4', description: 'Dashboard' },
       { id: 'api', label: 'NestJS API', description: 'Domain Modules' },
       { id: 'db', label: 'PostgreSQL', description: 'ACID Transactions' },
-      { id: 'pay', label: 'Stripe', description: 'Billing / Wallets' },
-      { id: 'ai', label: 'Gemini', description: 'Content / Images' },
+      { id: 'ext', label: 'Stripe + Gemini', description: 'Billing / Content AI' },
     ],
     caseStudy: {
       problem: [
