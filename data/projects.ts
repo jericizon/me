@@ -9,8 +9,8 @@ export const projects: Project[] = [
     role: 'Founder & Lead Developer',
     year: '2025',
     description:
-      'Production web platform for Philippine expressway travelers with route calculation and real-time toll estimation.',
-    stack: ['Nuxt', 'Cloudflare', 'Dynamic Toll APIs', 'Google Analytics'],
+      'Production web platform for Philippine expressway travelers with route calculation, real-time toll estimation and AI-assisted toll-data ingestion.',
+    stack: ['Nuxt', 'Cloudflare', 'Claude', 'Dynamic Toll APIs', 'Google Analytics'],
     metric: {
       value: '26k+',
       label: 'peak monthly active users',
@@ -19,10 +19,11 @@ export const projects: Project[] = [
     gallery: ['/images/projects/expresswayph-analytics.webp'],
     liveUrl: 'https://expresswayph.com',
     architecture: [
-      { id: 'client', label: 'Traveler', description: 'Mobile / Web' },
-      { id: 'edge', label: 'Cloudflare Edge', description: 'DNS / CDN / Cache' },
-      { id: 'app', label: 'Nuxt', description: 'SSR / Prerender Engine' },
-      { id: 'core', label: 'Toll Matrix', description: 'Routing Service' },
+      { id: 'source', label: 'TRB Source', description: 'Official Toll Data' },
+      { id: 'extract', label: 'AI Extraction', description: 'Claude Workflow' },
+      { id: 'validate', label: 'Validation', description: 'Tests / AI Review / Smoke Checks' },
+      { id: 'json', label: 'Toll Matrix JSON', description: 'Fixed Schema' },
+      { id: 'app', label: 'Nuxt', description: 'Calculator / SSR' },
     ],
     caseStudy: {
       problem: [
@@ -32,6 +33,7 @@ export const projects: Project[] = [
       approach: [
         'I independently designed, built and deployed a lightweight, mobile-first web app with custom matrix computation logic.',
         'Toll data lives in offline-friendly data structures so the app stays fast and usable even on weak mobile connections.',
+        'For toll-data maintenance, I built a hybrid AI-assisted ingestion workflow that extracts official TRB matrix updates into fixed-schema JSON. Automated tests, secondary AI review and smoke checks validate mappings before the calculator uses the data.',
       ],
       decisions: [
         {
@@ -40,9 +42,19 @@ export const projects: Project[] = [
             'Zero-downtime deploys and global caching keep the platform available during nationwide travel surges.',
         },
         {
-          title: 'Decoupled JSON data feeds',
+          title: 'Fixed-schema JSON data feeds',
           detail:
-            'Toll rates update instantly without rebuilding or redeploying the application.',
+            'AI-assisted extraction maps official TRB updates into calculator-ready JSON, reducing manual toll-matrix re-entry.',
+        },
+        {
+          title: 'Layered validation before release',
+          detail:
+            'Unit tests, secondary AI review and smoke checks catch mapping gaps before updated toll data reaches the app.',
+        },
+        {
+          title: 'Scheduled and on-demand ingestion',
+          detail:
+            'Monthly extraction keeps toll data current, with manual runs available when source changes appear before the schedule.',
         },
         {
           title: 'Aggressive asset pruning',
@@ -54,6 +66,7 @@ export const projects: Project[] = [
         '26K monthly active users at peak (February 2026, Google Analytics)',
         '30.7% bounce rate, outperforming the Traffic & Route Planners peer median',
         '99.9% uptime during nationwide holiday travel surges',
+        'Reduced repetitive manual toll-matrix updates through AI-assisted extraction',
       ],
     },
   },
@@ -64,8 +77,8 @@ export const projects: Project[] = [
     positioning: 'B2B Lunch & Catering Platform',
     year: '2024',
     description:
-      'Multi-tenant enterprise platform connecting corporate teams, meal allowances and food preparation workflows.',
-    stack: ['Nuxt 4', 'NestJS', 'PostgreSQL', 'Stripe', 'AWS', 'Docker'],
+      'Multi-tenant enterprise platform for corporate ordering, meal allowances, food preparation workflows and AI-assisted catalog content.',
+    stack: ['Nuxt 4', 'NestJS', 'PostgreSQL', 'Gemini', 'Stripe', 'AWS', 'Docker'],
     image: '/images/projects/lunchonline.webp',
     gallery: ['/images/projects/lunchonline-admin.webp'],
     liveUrl: 'https://lunchonline.us',
@@ -74,22 +87,30 @@ export const projects: Project[] = [
       { id: 'app', label: 'Nuxt 4', description: 'Dashboard' },
       { id: 'api', label: 'NestJS API', description: 'Domain Modules' },
       { id: 'db', label: 'PostgreSQL', description: 'ACID Transactions' },
-      { id: 'ext', label: 'Stripe', description: 'Provider Dispatch' },
+      { id: 'pay', label: 'Stripe', description: 'Billing / Wallets' },
+      { id: 'ai', label: 'Gemini', description: 'Content / Images' },
     ],
     caseStudy: {
       problem: [
         'Multi-tenant corporate accounts need individual meal selections under strict company stipends, daily cutoff timers and consolidated monthly billing.',
         'Providers need aggregated orders early enough to prepare food, while finance teams need a single auditable invoice per company.',
+        'Restaurant owners often lacked polished product photos or detailed descriptions, slowing catalog setup and reducing customer confidence.',
       ],
       approach: [
         'A modular, domain-driven NestJS API backed by transactional PostgreSQL schemas keeps tenant data isolated and balances correct.',
         'A modern Nuxt frontend gives employees a fast ordering flow and gives administrators the operational controls they need.',
+        'A Gemini-powered generation workflow creates draft product descriptions and images from minimal input, primarily the product name, with cost-aware output constraints and human review before publishing.',
       ],
       decisions: [
         {
           title: 'Idempotent Stripe billing hooks',
           detail:
             'Payment webhooks are safe to retry, so duplicate deliveries never double-charge a corporate wallet.',
+        },
+        {
+          title: 'Human-in-the-loop AI publishing',
+          detail:
+            'Admins and restaurant owners can review, edit or regenerate Gemini-powered descriptions and images before they go live.',
         },
         {
           title: 'Automated reconciliation jobs',
@@ -105,6 +126,7 @@ export const projects: Project[] = [
       outcomes: [
         'Daily order cutoffs and provider aggregation fully automated',
         'Consolidated, auditable monthly billing per corporate account',
+        'Reduced manual copywriting and image preparation for restaurant owners',
       ],
     },
   },
