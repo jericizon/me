@@ -6,8 +6,8 @@ export const buildPillars: BuildPillar[] = [
     index: '01',
     title: 'AI Engineering',
     description:
-      'Working with AI agents and coding assistants to accelerate development, turning around features faster while raising the quality bar through generated tests, reviews and automation.',
-    stack: ['Claude Code', 'OpenAI Codex', 'MCP', 'Agentic Workflows', 'LLM Integration'],
+      'Building production GenAI features and AI-assisted automation, from Gemini-powered content generation to structured data extraction, human review and cost-aware workflow controls.',
+    stack: ['Gemini', 'Claude', 'OpenAI', 'MCP', 'Agentic Workflows'],
   },
   {
     id: 'product-engineering',
@@ -22,16 +22,16 @@ export const buildPillars: BuildPillar[] = [
     index: '03',
     title: 'Backend & APIs',
     description:
-      'Scalable REST APIs, authentication and authorization, third-party integrations, webhook handling and data integrity.',
-    stack: ['PHP', 'Laravel', 'Node.js', 'NestJS', 'REST APIs'],
+      'Scalable REST APIs, authentication and authorization, payment/webhook processing, background jobs and data integrity.',
+    stack: ['PHP', 'Laravel', 'Node.js', 'NestJS', 'REST APIs', 'BullMQ'],
   },
   {
     id: 'frontend',
     index: '04',
     title: 'Frontend Engineering',
     description:
-      'High-performance, responsive interfaces for dashboards, internal tools and client-facing platforms.',
-    stack: ['Vue', 'Nuxt', 'Tailwind CSS', 'TypeScript'],
+      'High-performance, responsive and accessibility-minded interfaces for dashboards, internal tools and client-facing platforms.',
+    stack: ['Vue', 'Nuxt', 'Tailwind CSS', 'TypeScript', 'Core Web Vitals'],
   },
   {
     id: 'data-infrastructure',
@@ -39,15 +39,15 @@ export const buildPillars: BuildPillar[] = [
     title: 'Data & Cloud Infrastructure',
     description:
       'Reliable architectures designed to run smoothly beyond the local development environment.',
-    stack: ['PostgreSQL', 'MySQL', 'AWS', 'Cloudflare', 'Docker', 'Linux', 'CI/CD'],
+    stack: ['PostgreSQL', 'MySQL', 'AWS', 'Cloudflare', 'Docker', 'Terraform', 'AWS Lambda'],
   },
   {
     id: 'engineering-quality',
     index: '06',
     title: 'Engineering Quality',
     description:
-      'Maintainable codebases backed by automated testing, security reviews and observability.',
-    stack: ['TDD', 'PHPUnit', 'Vitest', 'Security Hardening', 'Performance Tuning'],
+      'Maintainable codebases backed by automated testing, production monitoring, security reviews and performance validation.',
+    stack: ['TDD', 'PHPUnit', 'Vitest', 'Playwright', 'Cypress', 'Sentry', 'Datadog'],
   },
 ]
 
@@ -56,31 +56,37 @@ export const skillGroups: SkillGroup[] = [
     id: 'backend',
     label: 'Backend',
     primary: ['Laravel', 'NestJS'],
-    secondary: ['PHP', 'Node.js'],
+    secondary: ['PHP', 'Node.js', 'BullMQ', 'Laravel Queues', 'Redis Queues', 'WebSockets / Socket.io'],
   },
   {
     id: 'frontend',
     label: 'Frontend',
     primary: ['Nuxt', 'Vue 3'],
-    secondary: ['TypeScript', 'JavaScript'],
+    secondary: ['TypeScript', 'JavaScript', 'Performance Optimization', 'Accessibility'],
   },
   {
     id: 'database',
     label: 'Database',
     primary: ['PostgreSQL'],
-    secondary: ['MySQL', 'Redis'],
+    secondary: ['MySQL', 'Redis', 'Full-Text Search'],
   },
   {
     id: 'cloud-devops',
     label: 'Cloud & DevOps',
     primary: ['AWS', 'Cloudflare'],
-    secondary: ['Docker', 'Linux', 'CI/CD', 'DigitalOcean'],
+    secondary: ['Docker', 'Linux', 'CI/CD', 'Terraform', 'AWS Lambda', 'Sentry', 'Datadog'],
   },
   {
     id: 'testing-quality',
     label: 'Testing & Quality',
-    primary: [],
-    secondary: ['TDD', 'PHPUnit', 'Automated Integration Testing'],
+    primary: ['Playwright', 'Cypress'],
+    secondary: ['TDD', 'PHPUnit', 'Vitest', 'Jest', 'Automated Integration Testing'],
+  },
+  {
+    id: 'payments-auth',
+    label: 'Payments & Auth',
+    primary: ['Stripe', 'Xendit'],
+    secondary: ['Payment Webhooks', 'Idempotency', 'Reconciliation', 'JWT', 'OAuth2', 'RBAC', 'Session Auth', 'API Keys'],
   },
   {
     id: 'ui-styling',
@@ -92,6 +98,6 @@ export const skillGroups: SkillGroup[] = [
     id: 'additional',
     label: 'Additional',
     primary: [],
-    secondary: ['React', 'Terraform', 'WordPress'],
+    secondary: ['React', 'WordPress', 'Gatsby', 'GraphQL Data Consumption'],
   },
 ]

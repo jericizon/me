@@ -7,14 +7,16 @@ export const experiences: Experience[] = [
     company: 'Cloudstaff',
     period: 'Apr 2024 - Nov 2026',
     summary:
-      'SLA-driven Laravel systems for a confidential Australian client that ends November 2026, across AWS, Azure, Kinsta and Ploi.',
+      'SLA-driven Laravel systems for a confidential Australian client across AWS, Azure, Kinsta and Ploi.',
     highlights: [
-      'Develop and maintain SLA-driven Laravel systems, upholding 99.9% uptime',
-      'Deliver high-priority features across multiple projects under tight timelines',
-      'Manage infrastructure deployments on AWS, Azure, Kinsta and Ploi',
-      'Apply AI-assisted engineering workflows (Claude Code, Codex, MCP)',
+      'Developed and maintained SLA-driven Laravel systems, upholding 99.9% uptime',
+      'Delivered high-priority features across multiple projects under tight timelines',
+      'Integrated Next.js and Gatsby frontends with decoupled Laravel REST APIs and asynchronous queue pipelines',
+      'Implemented client-requested accessibility, search and performance improvements across SLA-backed platforms',
+      'Managed infrastructure deployments on AWS, Azure, Kinsta and Ploi',
+      'Applied AI-assisted engineering workflows (Claude Code, Codex, MCP)',
     ],
-    stack: ['Laravel', 'AWS', 'Azure', 'Vue.js', 'Gatsby'],
+    stack: ['Laravel', 'AWS', 'Azure', 'Vue.js', 'Next.js', 'Gatsby'],
   },
   {
     id: 'imaginary-ones',
@@ -26,9 +28,10 @@ export const experiences: Experience[] = [
     highlights: [
       'Architected backend systems and REST APIs with NestJS, Node.js and Supabase',
       'Implemented Supabase RLS, Edge Functions and Redis caching for multi-tenant data',
+      'Defined AWS infrastructure with Terraform and supported predictable Dockerized deployments',
       'Built full-stack features with Nuxt and React, deployed via Docker and CI/CD on AWS',
     ],
-    stack: ['NestJS', 'Node.js', 'Supabase', 'Nuxt', 'React', 'PostgreSQL', 'AWS'],
+    stack: ['NestJS', 'Node.js', 'Supabase', 'Nuxt', 'React', 'PostgreSQL', 'AWS', 'Terraform'],
   },
   {
     id: 'offeo',
