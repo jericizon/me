@@ -36,6 +36,10 @@ assertGeneratedIncludes('id="premise"')
 assertGeneratedIncludes('id="proof"')
 assertGeneratedIncludes('id="workflow"')
 assertGeneratedIncludes('story-progress')
+assertFileIncludes('components/hero/ProductionSystemVisual.vue', 'aria-hidden')
+assertGeneratedIncludes('production-system-visual')
+assertGeneratedIncludes('Follow the production story')
+assertGeneratedIncludes('Proof before claims')
 
 if (failures.length) {
   console.error('storytelling verification failed:')
