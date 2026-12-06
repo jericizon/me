@@ -8,7 +8,7 @@ const metrics = [
 </script>
 
 <template>
-  <section aria-label="Experience metrics" class="border-y border-surface-border">
+  <section id="proof" aria-label="Experience metrics" class="scroll-mt-20 border-y border-surface-border">
     <AppContainer>
       <dl
         class="grid grid-cols-2 gap-px overflow-hidden bg-surface-border/60 lg:grid-cols-4"

@@ -93,3 +93,18 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Story reveal progressive enhancement */
+.story-reveal.is-enhanced {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 16px), 0);
+  transition:
+    opacity 420ms ease,
+    transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.story-reveal.is-enhanced.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}

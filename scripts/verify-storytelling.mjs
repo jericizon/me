@@ -1,0 +1,46 @@
+import { existsSync, readFileSync } from 'node:fs'
+
+const failures = []
+
+const assertFileIncludes = (path, needle) => {
+  if (!existsSync(path)) {
+    failures.push(`${path}: file missing (needed for ${JSON.stringify(needle)})`)
+    return
+  }
+  const text = readFileSync(path, 'utf8')
+  if (!text.includes(needle)) {
+    failures.push(`${path}: missing ${JSON.stringify(needle)}`)
+  }
+}
+
+const assertGeneratedIncludes = (needle) => {
+  const path = '.output/public/index.html'
+  if (!existsSync(path)) {
+    failures.push(`${path}: generated homepage missing; run pnpm run generate`)
+    return
+  }
+  const text = readFileSync(path, 'utf8')
+  if (!text.includes(needle)) {
+    failures.push(`${path}: missing ${JSON.stringify(needle)}`)
+  }
+}
+
+assertFileIncludes('data/story.ts', "id: 'premise'")
+assertFileIncludes('data/story.ts', "id: 'contact'")
+assertFileIncludes('components/story/StoryProgress.vue', 'aria-current')
+assertFileIncludes('components/story/StoryProgress.vue', 'storyChapters')
+assertFileIncludes('components/story/StoryReveal.vue', 'IntersectionObserver')
+assertFileIncludes('components/story/StoryReveal.vue', 'prefers-reduced-motion')
+assertFileIncludes('pages/index.vue', '<StoryProgress')
+assertGeneratedIncludes('id="premise"')
+assertGeneratedIncludes('id="proof"')
+assertGeneratedIncludes('id="workflow"')
+assertGeneratedIncludes('story-progress')
+
+if (failures.length) {
+  console.error('storytelling verification failed:')
+  for (const failure of failures) console.error(`- ${failure}`)
+  process.exit(1)
+}
+
+console.log('storytelling verification PASS')

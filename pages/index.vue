@@ -62,6 +62,7 @@ useHead({
 
 <template>
   <div>
+    <StoryProgress />
     <HeroSection />
     <ProofMetrics />
     <SelectedWork />

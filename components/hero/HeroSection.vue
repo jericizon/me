@@ -4,6 +4,7 @@ const stack = ['GenAI', 'Laravel', 'Vue / Nuxt', 'NestJS', 'AWS']
 
 <template>
   <section
+    id="premise"
     class="flex min-h-[100dvh] flex-col justify-center pt-20 md:pt-24"
     aria-label="Introduction"
   >

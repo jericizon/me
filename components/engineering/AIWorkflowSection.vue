@@ -4,7 +4,8 @@ import { aiTools, aiWorkflowStatement, aiWorkflowSteps } from '~/data/philosophy
 
 <template>
   <section
-    class="border-t border-surface-border bg-surface/40 py-20 md:py-28"
+    id="workflow"
+    class="scroll-mt-20 border-t border-surface-border bg-surface/40 py-20 md:py-28"
     aria-label="AI-assisted engineering workflow"
   >
     <AppContainer>
