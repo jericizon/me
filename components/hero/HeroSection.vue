@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const stack = ['Laravel', 'Vue / Nuxt', 'NestJS', 'AWS']
+const stack = ['GenAI', 'Laravel', 'Vue / Nuxt', 'NestJS', 'AWS']
 </script>
 
 <template>
@@ -15,7 +15,7 @@ const stack = ['Laravel', 'Vue / Nuxt', 'NestJS', 'AWS']
           :enter="{ opacity: 1, y: 0, transition: { duration: 500 } }"
           class="font-mono text-xs uppercase tracking-widest text-accent"
         >
-          Senior AI & Full-Stack Engineer
+          Senior Applied AI & Full-Stack Engineer
         </p>
 
         <h1
@@ -33,7 +33,8 @@ const stack = ['Laravel', 'Vue / Nuxt', 'NestJS', 'AWS']
           :enter="{ opacity: 1, y: 0, transition: { duration: 600, delay: 200 } }"
           class="max-w-xl text-lg leading-relaxed text-text-secondary"
         >
-          I design, build and operate web systems from architecture to deployment.
+          I design, build and operate production web systems, GenAI features, and automation
+          from architecture to deployment.
         </p>
 
         <div

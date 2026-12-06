@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const emailHref = ref<string>()
 onMounted(() => {
-  emailHref.value = contactMailto('Senior AI & Full-Stack Engineering Opportunity')
+  emailHref.value = contactMailto('Senior Applied AI & Full-Stack Engineering Opportunity')
 })
 
 const { trackEvent } = useAnalytics()
@@ -25,8 +25,8 @@ const { trackEvent } = useAnalytics()
         </h2>
         <p class="text-lg leading-relaxed text-text-secondary">
           Looking for a senior engineer who can take ownership beyond writing
-          tickets? I'm open to senior full-stack engineering opportunities,
-          long-term product work and technically interesting projects.
+          tickets? I'm open to senior applied AI and full-stack engineering
+          opportunities, long-term product work and technically interesting projects.
         </p>
 
         <div class="flex flex-wrap items-center gap-3 pt-2">

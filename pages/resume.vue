@@ -27,9 +27,9 @@ const periodStartDatetime = (period: string): string | undefined => {
   return monthNumber && year ? `${year}-${monthNumber}` : undefined
 }
 
-const pageTitle = 'Jeric Izon - Senior AI & Full-Stack Engineer Resume'
+const pageTitle = 'Jeric Izon - Senior Applied AI & Full-Stack Engineer Resume'
 const pageDescription =
-  'Resume of Jeric Izon, a senior AI and full-stack engineer specializing in Laravel, Node.js, NestJS, Vue/Nuxt, AWS, AI agents, LLM integrations, automation, and SaaS architecture.'
+  'Resume of Jeric Izon, a senior applied AI and full-stack engineer specializing in production GenAI features, AI-assisted automation, NestJS, Node.js, Laravel, Vue/Nuxt, AWS, payments, and SaaS architecture.'
 const canonicalUrl = 'https://jericizon.github.io/me/resume'
 
 useSeoMeta({

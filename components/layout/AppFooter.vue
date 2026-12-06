@@ -17,9 +17,9 @@ onMounted(() => {
           <span class="font-display text-sm font-bold tracking-tight text-text-primary">
             JERIC IZON
           </span>
-          <span class="text-sm text-text-secondary">Senior AI &amp; Full-Stack Engineer</span>
+          <span class="text-sm text-text-secondary">Senior Applied AI &amp; Full-Stack Engineer</span>
           <span class="font-mono text-xs tracking-wide text-text-muted">
-            Laravel - Node.js - NestJS - Vue/Nuxt - AWS
+            GenAI - NestJS - Node.js - Laravel - Vue/Nuxt - AWS
           </span>
         </div>
 
