@@ -45,6 +45,8 @@ assertGeneratedIncludes('project-story-panel')
 assertGeneratedIncludes('ExpresswayPH')
 assertGeneratedIncludes('LunchOnline')
 assertGeneratedIncludes('View full case study')
+assertGeneratedIncludes('Systems, not isolated features')
+assertGeneratedIncludes('capability-chapter')
 
 if (failures.length) {
   console.error('storytelling verification failed:')
