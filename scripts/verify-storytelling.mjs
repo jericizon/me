@@ -40,6 +40,11 @@ assertFileIncludes('components/hero/ProductionSystemVisual.vue', 'aria-hidden')
 assertGeneratedIncludes('production-system-visual')
 assertGeneratedIncludes('Follow the production story')
 assertGeneratedIncludes('Proof before claims')
+assertFileIncludes('components/work/ProjectStoryPanel.vue', 'project-story-panel')
+assertGeneratedIncludes('project-story-panel')
+assertGeneratedIncludes('ExpresswayPH')
+assertGeneratedIncludes('LunchOnline')
+assertGeneratedIncludes('View full case study')
 
 if (failures.length) {
   console.error('storytelling verification failed:')

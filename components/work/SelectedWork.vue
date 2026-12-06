@@ -18,14 +18,15 @@ const close = () => {
     <AppContainer>
       <SectionHeader
         eyebrow="Selected Work"
-        title="Products, platforms and systems I've designed and built."
+        title="Production stories, not just project cards."
       />
 
-      <div class="mt-12 grid gap-6 md:grid-cols-2">
-        <ProjectCard
-          v-for="project in projects"
+      <div class="mt-12 flex flex-col gap-10 lg:gap-14">
+        <ProjectStoryPanel
+          v-for="(project, index) in projects"
           :key="project.id"
           :project="project"
+          :index="index"
           @select="open"
         />
       </div>
