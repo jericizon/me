@@ -24,17 +24,16 @@ const alternate = computed(() => props.index % 2 === 1)
     >
       <div class="grid gap-0 lg:grid-cols-[minmax(0,0.95fr)_minmax(340px,1.05fr)]">
         <div
-          class="relative min-h-64 overflow-hidden border-b border-surface-border lg:border-b-0"
+          class="relative flex min-h-64 items-center justify-center overflow-hidden border-b border-surface-border bg-base/50 p-5 md:p-6 lg:border-b-0 lg:p-8"
           :class="alternate ? 'lg:order-2 lg:border-l' : 'lg:border-r'"
         >
           <img
             v-if="project.image"
             :src="withBasePath(project.image)"
             :alt="`${project.title} product interface`"
-            class="h-full w-full object-cover"
+            class="aspect-video w-full max-w-full rounded-lg border border-surface-border object-contain shadow-2xl shadow-black/10"
             loading="lazy"
           >
-          <div class="absolute inset-0 bg-gradient-to-t from-base/55 via-transparent to-transparent" aria-hidden="true" />
           <div class="absolute bottom-4 left-4 rounded-full border border-surface-border bg-base/85 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-text-secondary backdrop-blur">
             {{ project.positioning }} · {{ project.year }}
           </div>

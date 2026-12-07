@@ -65,6 +65,8 @@ assertFileIncludes('components/story/StoryProgress.vue', 'aria-live')
 assertFileIncludes('components/engineering/WhatIBuild.vue', 'xl:grid-cols')
 assertFileExcludes('components/engineering/EngineeringPhilosophy.vue', 'lg:ml-10')
 assertFileIncludes('components/engineering/ExperienceTimeline.vue', 'left-[-1px] w-0.5')
+assertFileIncludes('components/work/ProjectStoryPanel.vue', 'object-contain')
+assertFileExcludes('components/work/ProjectStoryPanel.vue', 'h-full w-full object-cover')
 
 if (failures.length) {
   console.error('storytelling verification failed:')
