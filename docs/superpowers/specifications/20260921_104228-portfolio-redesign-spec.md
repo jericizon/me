@@ -272,7 +272,7 @@ A clean, classified table emphasizing primary proficiencies over exhaustive keyw
 ### 5.8 AI-Assisted Engineering Workflow (`AIWorkflowSection.vue`)
 Presents AI as a professional productivity multiplier:
 - **Workflow Loop:** Understand -> Plan -> Implement -> Test -> Review -> Ship.
-- **Core Toolset:** Windsurf, Claude Code, Codex CLI, ChatGPT.
+- **Core Toolset:** Devin, Claude Code, Codex CLI, ChatGPT.
 - **Philosophy:** Accelerating research, boilerplate generation, and edge-case test authoring while maintaining strict personal accountability for architectural soundness, security, and runtime correctness.
 
 ### 5.9 About Me Section (`AboutSection.vue`)

@@ -79,6 +79,8 @@ assertFileIncludes('components/story/StoryReveal.vue', "rootMargin: '0px 0px -4%
 assertFileIncludes('components/story/StoryReveal.vue', 'threshold: 0.05')
 assertFileExcludes('components/engineering/WhatIBuild.vue', 'index * 60')
 assertFileExcludes('components/engineering/ExperienceTimeline.vue', 'index * 70')
+assertFileExcludes('data/philosophy.ts', 'Windsurf')
+assertFileIncludes('data/philosophy.ts', 'Devin')
 
 if (failures.length) {
   console.error('storytelling verification failed:')

@@ -60,7 +60,7 @@ export const aiWorkflowSteps: AIWorkflowStep[] = [
   },
 ]
 
-export const aiTools: string[] = ['Windsurf', 'Claude Code', 'Codex CLI', 'ChatGPT']
+export const aiTools: string[] = ['Devin', 'Claude Code', 'Codex CLI', 'ChatGPT']
 
 export const aiWorkflowStatement =
   'I use AI as an engineering multiplier - not as a replacement for engineering judgment.'

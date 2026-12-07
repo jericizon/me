@@ -703,7 +703,7 @@ SHIP
 Tools:
 
 ```text
-Windsurf
+Devin
 Claude Code
 Codex CLI
 ChatGPT

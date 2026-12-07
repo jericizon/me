@@ -343,7 +343,7 @@ Commit message: `feat(engineering): implement ExperienceTimeline and TechStackMa
 - [ ] **Step 1: Implement `AIWorkflowSection.vue`**
 Display the 6-stage engineering loop:
 `Understand` -> `Plan` -> `Implement` -> `Test` -> `Review` -> `Ship`.
-List toolset: Windsurf, Claude Code, Codex CLI, ChatGPT.
+List toolset: Devin, Claude Code, Codex CLI, ChatGPT.
 Clear statement: "I use AI as an engineering multiplier - not as a replacement for engineering judgment."
 
 - [ ] **Step 2: Verify compilation**
