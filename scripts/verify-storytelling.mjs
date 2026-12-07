@@ -13,6 +13,17 @@ const assertFileIncludes = (path, needle) => {
   }
 }
 
+const assertFileExcludes = (path, needle) => {
+  if (!existsSync(path)) {
+    failures.push(`${path}: file missing (needed for exclusion ${JSON.stringify(needle)})`)
+    return
+  }
+  const text = readFileSync(path, 'utf8')
+  if (text.includes(needle)) {
+    failures.push(`${path}: unexpectedly contains ${JSON.stringify(needle)}`)
+  }
+}
+
 const assertGeneratedIncludes = (needle) => {
   const path = '.output/public/index.html'
   if (!existsSync(path)) {
@@ -27,7 +38,6 @@ const assertGeneratedIncludes = (needle) => {
 
 assertFileIncludes('data/story.ts', "id: 'premise'")
 assertFileIncludes('data/story.ts', "id: 'contact'")
-assertFileIncludes('components/story/StoryProgress.vue', 'aria-current')
 assertFileIncludes('components/story/StoryProgress.vue', 'storyChapters')
 assertFileIncludes('components/story/StoryReveal.vue', 'IntersectionObserver')
 assertFileIncludes('components/story/StoryReveal.vue', 'prefers-reduced-motion')
@@ -50,6 +60,11 @@ assertGeneratedIncludes('capability-chapter')
 assertGeneratedIncludes('ownership-journey')
 assertGeneratedIncludes('workflow-pipeline')
 assertGeneratedIncludes('Start the next build')
+assertFileExcludes('components/story/StoryProgress.vue', '<NuxtLink')
+assertFileIncludes('components/story/StoryProgress.vue', 'aria-live')
+assertFileIncludes('components/engineering/WhatIBuild.vue', 'xl:grid-cols')
+assertFileExcludes('components/engineering/EngineeringPhilosophy.vue', 'lg:ml-10')
+assertFileIncludes('components/engineering/ExperienceTimeline.vue', 'left-[-1px] w-0.5')
 
 if (failures.length) {
   console.error('storytelling verification failed:')

@@ -14,6 +14,10 @@ const progressWidth = computed(
   () => `${((activeIndex.value + 1) / storyChapters.length) * 100}%`,
 )
 
+const activeChapterMeta = computed(
+  () => storyChapters[activeIndex.value] ?? storyChapters[0],
+)
+
 onMounted(() => {
   const sections = storyChapters
     .map((chapter) => document.getElementById(chapter.id))
@@ -53,34 +57,26 @@ onBeforeUnmount(() => {
     />
   </div>
 
-  <nav
-    class="story-progress fixed right-4 top-1/2 z-30 hidden -translate-y-1/2 2xl:block"
+  <aside
+    class="story-progress fixed right-5 top-1/2 z-20 hidden -translate-y-1/2 2xl:block"
     aria-label="Portfolio story progress"
   >
-    <ol class="flex flex-col items-end gap-1">
-      <li v-for="chapter in storyChapters" :key="chapter.id">
-        <NuxtLink
-          :to="`/#${chapter.id}`"
-          class="group flex min-h-[44px] items-center justify-end gap-2 rounded-md px-2 text-right transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-base"
-          :class="activeChapter === chapter.id ? 'text-accent' : 'text-text-muted hover:text-text-secondary'"
-          :aria-current="activeChapter === chapter.id ? 'location' : undefined"
-        >
-          <span
-            class="text-[10px] font-medium uppercase tracking-[0.2em] opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
-            :class="activeChapter === chapter.id ? 'opacity-100' : ''"
-          >
-            {{ chapter.label }}
-          </span>
-          <span class="font-mono text-[10px] tracking-widest">
-            {{ chapter.index }}
-          </span>
-          <span
-            class="h-px transition-all duration-300"
-            :class="activeChapter === chapter.id ? 'w-8 bg-accent' : 'w-4 bg-text-muted/50 group-hover:bg-text-secondary'"
-            aria-hidden="true"
-          />
-        </NuxtLink>
-      </li>
-    </ol>
-  </nav>
+    <div class="flex flex-col items-center gap-3">
+      <span
+        class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent"
+        aria-live="polite"
+      >
+        {{ activeChapterMeta.label }}
+      </span>
+      <div class="relative h-40 w-px overflow-hidden rounded-full bg-surface-border" aria-hidden="true">
+        <div
+          class="absolute left-0 top-0 w-full bg-accent transition-[height] duration-300 ease-out"
+          :style="{ height: progressWidth }"
+        />
+      </div>
+      <span class="font-mono text-[10px] tracking-widest text-text-muted" aria-hidden="true">
+        {{ activeChapterMeta.index }}
+      </span>
+    </div>
+  </aside>
 </template>

@@ -16,7 +16,7 @@ import { experiences } from '~/data/experience'
       />
 
       <ol class="relative mt-12 flex flex-col gap-10 pl-8">
-        <span class="absolute bottom-3 left-[5px] top-3 w-px bg-gradient-to-b from-accent via-surface-border to-surface-border" aria-hidden="true" />
+        <span class="absolute bottom-3 left-[-1px] w-0.5 top-3 bg-gradient-to-b from-accent via-surface-border to-surface-border" aria-hidden="true" />
         <StoryReveal
           v-for="(job, index) in experiences"
           :key="job.id"

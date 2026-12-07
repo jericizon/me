@@ -31,7 +31,6 @@ import { philosophies } from '~/data/philosophy'
           >
             <article
               class="relative flex flex-col gap-3 py-6 pl-8"
-              :class="index % 2 ? 'lg:ml-10' : ''"
             >
               <span class="absolute left-0 top-8 h-px w-6 bg-accent" aria-hidden="true" />
               <span class="font-mono text-xs tracking-widest text-text-muted">

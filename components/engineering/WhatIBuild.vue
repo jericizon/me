@@ -2,12 +2,12 @@
 import { buildPillars } from '~/data/skills'
 
 const spans = [
-  'lg:col-span-4 lg:row-span-2',
-  'lg:col-span-2',
-  'lg:col-span-2',
-  'lg:col-span-2 lg:translate-y-8',
-  'lg:col-span-3 lg:-translate-y-8',
-  'lg:col-span-3',
+  'xl:col-span-2',
+  'xl:col-span-2',
+  'xl:col-span-2',
+  'xl:col-span-2',
+  'xl:col-span-2',
+  'xl:col-span-2',
 ]
 </script>
 
@@ -18,7 +18,7 @@ const spans = [
     aria-label="Engineering capabilities"
   >
     <AppContainer>
-      <div class="capability-chapter grid gap-10 lg:grid-cols-[minmax(260px,0.65fr)_1fr] lg:gap-14">
+      <div class="capability-chapter grid gap-10 xl:grid-cols-[minmax(260px,0.65fr)_1fr] xl:gap-14">
         <div class="max-w-xl">
           <SectionHeader
             eyebrow="Capabilities"
@@ -30,7 +30,7 @@ const spans = [
           </p>
         </div>
 
-        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:pb-12">
+        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4 xl:pb-12">
           <StoryReveal
             v-for="(pillar, index) in buildPillars"
             :key="pillar.id"
