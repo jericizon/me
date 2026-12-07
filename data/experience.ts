@@ -19,33 +19,20 @@ export const experiences: Experience[] = [
     stack: ['Laravel', 'AWS', 'Azure', 'Vue.js', 'Next.js', 'Gatsby'],
   },
   {
-    id: 'imaginary-ones',
+    id: 'offeo-ventures',
     role: 'Senior Software Engineer, Backend & Full-Stack',
-    company: 'Imaginary Ones | Bubio.ai',
-    period: '2022 - 2024',
-    summary:
-      'Backend architecture and full-stack development for two early-stage products: Imaginary Ones and Bubio.ai.',
-    highlights: [
-      'Architected backend systems and REST APIs with NestJS, Node.js and Supabase',
-      'Implemented Supabase RLS, Edge Functions and Redis caching for multi-tenant data',
-      'Defined AWS infrastructure with Terraform and supported predictable Dockerized deployments',
-      'Built full-stack features with Nuxt and React, deployed via Docker and CI/CD on AWS',
-    ],
-    stack: ['NestJS', 'Node.js', 'Supabase', 'Nuxt', 'React', 'PostgreSQL', 'AWS', 'Terraform'],
-  },
-  {
-    id: 'offeo',
-    role: 'Senior Software Engineer, Backend & Full-Stack',
-    company: 'OFFEO',
+    company: 'OFFEO / Imaginary Ones / Bubio.ai',
     period: '2018 - 2024',
     summary:
-      'Founding engineer of a SaaS video-creation platform; built the backend and rendering pipeline, then maintained and scaled the mature platform.',
+      'Founding engineer within a Singapore-based startup company, scaling OFFEO while taking on additional startup ventures including Imaginary Ones and Bubio.ai.',
     highlights: [
-      'Built the platform backend and frontend from the ground up, promoted to Senior in 2020',
+      'Built OFFEO\'s backend and frontend from the ground up, promoted to Senior in 2020',
       'Architected a distributed rendering/export engine (Node.js, FFmpeg, Laravel queues, Redis, S3)',
-      'Maintained and scaled the mature platform from 2022 while new products ran in parallel',
-      'Owned production maintenance, export servers and mentoring',
+      'Maintained and scaled the mature OFFEO platform while new venture products were developed in parallel',
+      'Architected NestJS, Node.js and Supabase backends for Imaginary Ones and Bubio.ai',
+      'Implemented Supabase RLS, Edge Functions and Redis caching for multi-tenant data isolation',
+      'Defined AWS infrastructure with Terraform and shipped Nuxt/React features through Dockerized CI/CD',
     ],
-    stack: ['Laravel', 'Node.js', 'Vue', 'FFmpeg', 'Redis', 'AWS', 'Docker'],
+    stack: ['Laravel', 'Node.js', 'NestJS', 'Vue', 'Nuxt', 'React', 'FFmpeg', 'Supabase', 'PostgreSQL', 'Redis', 'AWS', 'Docker', 'Terraform'],
   },
 ]
