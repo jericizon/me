@@ -21,7 +21,7 @@ import { experiences } from '~/data/experience'
           v-for="(job, index) in experiences"
           :key="job.id"
           tag="li"
-          :delay="index * 70"
+          :delay="index * 25"
           :y="14"
           class="relative flex flex-col gap-3"
         >

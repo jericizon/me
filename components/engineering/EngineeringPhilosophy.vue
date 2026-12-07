@@ -26,7 +26,7 @@ import { philosophies } from '~/data/philosophy'
             v-for="(item, index) in philosophies"
             :key="item.index"
             tag="li"
-            :delay="index * 70"
+            :delay="index * 25"
             :y="10"
           >
             <article

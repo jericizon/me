@@ -18,7 +18,7 @@ const metrics = [
           <StoryReveal
             v-for="(metric, index) in metrics"
             :key="metric.label"
-            :delay="index * 80"
+            :delay="index * 25"
             :y="12"
           >
             <div class="flex h-full flex-col gap-2 bg-base px-6 py-7">

@@ -22,7 +22,7 @@ import { aiTools, aiWorkflowStatement, aiWorkflowSteps } from '~/data/philosophy
             v-for="(step, index) in aiWorkflowSteps"
             :key="step.index"
             tag="li"
-            :delay="index * 55"
+            :delay="index * 25"
             :y="12"
             class="relative flex flex-col gap-2 rounded-lg border border-surface-border bg-base p-4"
           >
@@ -41,7 +41,7 @@ import { aiTools, aiWorkflowStatement, aiWorkflowSteps } from '~/data/philosophy
           </StoryReveal>
         </ol>
 
-        <StoryReveal :delay="160" :y="12">
+        <StoryReveal :delay="50" :y="12">
           <div class="flex h-full flex-col gap-4 rounded-xl border border-accent/25 bg-base/80 p-5">
             <h3 class="font-mono text-xs uppercase tracking-widest text-text-muted">
               Toolset

@@ -34,7 +34,7 @@ const spans = [
           <StoryReveal
             v-for="(pillar, index) in buildPillars"
             :key="pillar.id"
-            :delay="index * 60"
+            :delay="index * 25"
             :y="14"
             :class="spans[index]"
           >

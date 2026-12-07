@@ -73,6 +73,12 @@ assertFileExcludes('components/work/ProjectStoryPanel.vue', 'Architecture path')
 assertFileExcludes('components/work/ProjectStoryPanel.vue', 'sm:grid-cols-2')
 assertFileIncludes('components/work/ProjectStoryPanel.vue', 'proofLine')
 assertFileIncludes('components/work/ProjectStoryPanel.vue', 'project.stack.slice(0, 3)')
+assertFileIncludes('assets/css/tailwind.css', 'opacity 240ms ease')
+assertFileIncludes('assets/css/tailwind.css', 'transform 240ms cubic-bezier')
+assertFileIncludes('components/story/StoryReveal.vue', "rootMargin: '0px 0px -4% 0px'")
+assertFileIncludes('components/story/StoryReveal.vue', 'threshold: 0.05')
+assertFileExcludes('components/engineering/WhatIBuild.vue', 'index * 60')
+assertFileExcludes('components/engineering/ExperienceTimeline.vue', 'index * 70')
 
 if (failures.length) {
   console.error('storytelling verification failed:')

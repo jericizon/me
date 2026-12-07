@@ -42,8 +42,8 @@ onMounted(() => {
       }
     },
     {
-      rootMargin: '0px 0px -12% 0px',
-      threshold: 0.12,
+      rootMargin: '0px 0px -4% 0px',
+      threshold: 0.05,
     },
   )
   observer.observe(element.value)

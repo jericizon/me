@@ -10,7 +10,7 @@
           <SectionHeader eyebrow="About" title="A little about me" />
         </StoryReveal>
 
-        <StoryReveal :delay="90" :y="12">
+        <StoryReveal :delay="30" :y="12">
           <div class="flex max-w-2xl flex-col gap-5 text-base leading-relaxed text-text-secondary">
             <p>
               I'm a full-stack engineer based in the Philippines with more than a

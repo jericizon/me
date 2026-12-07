@@ -20,7 +20,7 @@ const alternate = computed(() => props.index % 2 === 1)
 </script>
 
 <template>
-  <StoryReveal :delay="index * 70" :y="18">
+  <StoryReveal :delay="index * 25" :y="18">
     <article
       class="project-story-panel overflow-hidden rounded-2xl border border-surface-border bg-surface/60"
       :aria-labelledby="`project-story-${project.id}`"
