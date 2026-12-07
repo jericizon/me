@@ -3,6 +3,7 @@ import { storyChapters } from '~/data/story'
 
 const activeChapter = ref(storyChapters[0].id)
 let observer: IntersectionObserver | null = null
+const ratios = new Map<string, number>()
 
 const activeIndex = computed(() => {
   const index = storyChapters.findIndex((chapter) => chapter.id === activeChapter.value)
@@ -20,10 +21,12 @@ onMounted(() => {
 
   observer = new IntersectionObserver(
     (entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
-      if (visible?.target.id) activeChapter.value = visible.target.id
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) ratios.set(entry.target.id, entry.intersectionRatio)
+        else ratios.delete(entry.target.id)
+      })
+      const visible = [...ratios.entries()].sort((a, b) => b[1] - a[1])[0]
+      if (visible?.[0]) activeChapter.value = visible[0]
     },
     {
       rootMargin: '-30% 0px -55% 0px',
@@ -41,7 +44,7 @@ onBeforeUnmount(() => {
 
 <template>
   <div
-    class="story-progress fixed inset-x-0 bottom-0 z-30 h-0.5 bg-surface-border/60 lg:hidden"
+    class="story-progress fixed inset-x-0 bottom-0 z-30 h-0.5 bg-surface-border/60 2xl:hidden"
     aria-hidden="true"
   >
     <div
@@ -51,7 +54,7 @@ onBeforeUnmount(() => {
   </div>
 
   <nav
-    class="story-progress fixed right-4 top-1/2 z-30 hidden -translate-y-1/2 xl:block"
+    class="story-progress fixed right-4 top-1/2 z-30 hidden -translate-y-1/2 2xl:block"
     aria-label="Portfolio story progress"
   >
     <ol class="flex flex-col items-end gap-1">

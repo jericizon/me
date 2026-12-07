@@ -3,7 +3,7 @@ const metrics = [
   { value: `${yearsSince(CAREER_START)}+`, label: 'Years Engineering', context: 'shipping production systems' },
   { value: `${yearsSince(LARAVEL_START)}+`, label: 'Years Laravel', context: 'backend product platforms' },
   { value: `${yearsSince(VUE_START)}+`, label: 'Years Vue / Nuxt', context: 'interfaces and SSR apps' },
-  { value: '26k+', label: 'Product Users', context: 'across deployed platforms' },
+  { value: '26k+', label: 'Product Users', context: 'peak monthly on ExpresswayPH' },
 ]
 </script>
 

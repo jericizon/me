@@ -14,7 +14,7 @@ const stages = [
         <p class="font-mono text-[10px] uppercase tracking-[0.24em] text-accent">Production path</p>
         <p class="mt-1 text-sm text-text-secondary">How ideas become reliable software</p>
       </div>
-      <span class="rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-accent">
+      <span class="rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-text-primary">
         live system
       </span>
     </div>
@@ -25,7 +25,7 @@ const stages = [
         :key="stage.label"
         class="relative flex items-center gap-3 rounded-xl border border-surface-border/80 bg-base/80 px-4 py-3"
       >
-        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-accent/30 bg-accent/10 font-mono text-[10px] text-accent">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-accent/30 bg-accent/10 font-mono text-[10px] text-text-secondary">
           {{ String(index + 1).padStart(2, '0') }}
         </span>
         <span class="min-w-0 flex-1">

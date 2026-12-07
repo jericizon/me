@@ -25,7 +25,7 @@ import { skillGroups } from '~/data/skills'
               <span
                 v-for="tech in group.primary"
                 :key="tech"
-                class="rounded-md border border-accent/40 bg-accent-dim px-2.5 py-1 font-mono text-xs font-medium text-accent"
+                class="rounded-md border border-accent/40 bg-accent-dim px-2.5 py-1 font-mono text-xs font-medium text-text-primary"
               >
                 {{ tech }}
               </span>

@@ -16,7 +16,7 @@ const props = withDefaults(defineProps<{
 })
 
 const baseClasses =
-  'inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition-all duration-200 active:translate-y-px focus-visible:outline-none'
+  'inline-flex items-center justify-center gap-2 rounded-md min-h-[44px] px-5 py-2.5 text-sm font-medium transition-all duration-200 active:translate-y-px'
 
 const variantClasses: Record<NonNullable<typeof props.variant>, string> = {
   primary: 'bg-accent text-ink hover:bg-accent/90',

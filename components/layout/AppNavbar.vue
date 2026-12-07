@@ -51,7 +51,7 @@ onBeforeUnmount(() => {
         </BaseBadge>
       </div>
 
-      <ul class="hidden items-center gap-6 md:flex">
+      <ul class="hidden items-center gap-6 lg:flex">
         <li v-for="link in links" :key="link.to">
           <NuxtLink
             :to="link.to"
@@ -62,7 +62,7 @@ onBeforeUnmount(() => {
         </li>
       </ul>
 
-      <div class="hidden items-center gap-4 md:flex">
+      <div class="hidden items-center gap-4 lg:flex">
         <ThemeToggle />
         <a
           href="https://github.com/jericizon"
@@ -82,7 +82,7 @@ onBeforeUnmount(() => {
         <BaseButton to="/#contact" variant="primary">Let's Talk</BaseButton>
       </div>
 
-      <div class="flex items-center md:hidden">
+      <div class="flex items-center lg:hidden">
         <ThemeToggle />
         <button
           type="button"
@@ -104,7 +104,7 @@ onBeforeUnmount(() => {
     <div
       v-if="isOpen"
       id="mobile-nav"
-      class="fixed inset-x-0 top-16 bottom-0 z-40 border-t border-surface-border bg-base md:hidden"
+      class="fixed inset-x-0 top-16 bottom-0 z-40 border-t border-surface-border bg-base lg:hidden"
     >
       <nav aria-label="Mobile">
         <ul class="flex flex-col px-4 py-6 sm:px-6">
