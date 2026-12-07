@@ -21,9 +21,12 @@ const variantClasses: Record<NonNullable<typeof props.variant>, string> = {
   >
     <span
       v-if="props.dot"
-      class="h-1.5 w-1.5 rounded-full bg-accent"
+      class="relative flex h-2 w-2"
       aria-hidden="true"
-    />
+    >
+      <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75 motion-reduce:animate-none [animation-duration:2.2s]" />
+      <span class="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+    </span>
     <slot />
   </span>
 </template>
