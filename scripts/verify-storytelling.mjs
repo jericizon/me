@@ -69,6 +69,10 @@ assertFileIncludes('components/work/ProjectStoryPanel.vue', 'object-contain')
 assertFileExcludes('components/work/ProjectStoryPanel.vue', 'h-full w-full object-cover')
 assertFileIncludes('components/ui/BaseBadge.vue', 'animate-ping')
 assertFileIncludes('components/ui/BaseBadge.vue', 'motion-reduce:animate-none')
+assertFileExcludes('components/work/ProjectStoryPanel.vue', 'Architecture path')
+assertFileExcludes('components/work/ProjectStoryPanel.vue', 'sm:grid-cols-2')
+assertFileIncludes('components/work/ProjectStoryPanel.vue', 'proofLine')
+assertFileIncludes('components/work/ProjectStoryPanel.vue', 'project.stack.slice(0, 3)')
 
 if (failures.length) {
   console.error('storytelling verification failed:')
