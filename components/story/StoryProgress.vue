@@ -58,7 +58,7 @@ onBeforeUnmount(() => {
       <li v-for="chapter in storyChapters" :key="chapter.id">
         <NuxtLink
           :to="`/#${chapter.id}`"
-          class="group flex min-h-[44px] items-center justify-end gap-2 rounded-md px-2 text-right transition-colors"
+          class="group flex min-h-[44px] items-center justify-end gap-2 rounded-md px-2 text-right transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-base"
           :class="activeChapter === chapter.id ? 'text-accent' : 'text-text-muted hover:text-text-secondary'"
           :aria-current="activeChapter === chapter.id ? 'location' : undefined"
         >

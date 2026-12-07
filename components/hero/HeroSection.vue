@@ -74,7 +74,7 @@ const stack = ['GenAI', 'Laravel', 'Vue / Nuxt', 'NestJS', 'AWS']
 
       <a
         href="#proof"
-        class="group mt-14 inline-flex w-fit items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-text-muted transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-base lg:absolute lg:bottom-8 lg:left-1/2 lg:mt-0 lg:-translate-x-1/2"
+        class="group mt-10 inline-flex w-fit items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-text-muted transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-base lg:justify-self-center"
       >
         <span>Follow the production story</span>
         <span class="transition-transform duration-300 group-hover:translate-y-1" aria-hidden="true">↓</span>

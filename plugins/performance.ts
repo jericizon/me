@@ -1,6 +1,4 @@
 import { defineNuxtPlugin } from '#app'
-import { withBase } from 'ufo'
-import { useRuntimeConfig } from '#imports'
 
 export default defineNuxtPlugin((nuxtApp) => {
   // Only run on client-side
@@ -40,21 +38,6 @@ export default defineNuxtPlugin((nuxtApp) => {
         })
       }
       
-      // Preload critical resources (respect baseURL)
-      const baseURL = useRuntimeConfig().app.baseURL
-      const preloadLinks = [
-        { rel: 'preload', href: withBase('/icons/vue.svg', baseURL), as: 'image' },
-        { rel: 'preload', href: withBase('/icons/nuxt.svg', baseURL), as: 'image' },
-        { rel: 'preload', href: withBase('/icons/tailwind.svg', baseURL), as: 'image' }
-      ]
-      
-      preloadLinks.forEach(link => {
-        const linkEl = document.createElement('link')
-        linkEl.rel = link.rel
-        linkEl.href = link.href
-        linkEl.as = link.as
-        document.head.appendChild(linkEl)
-      })
     })
   }
 })
