@@ -4,7 +4,7 @@ export interface StoryChapter {
   index: string
 }
 
-export const storyChapters: StoryChapter[] = [
+export const storyChapters: [StoryChapter, ...StoryChapter[]] = [
   { id: 'premise', label: 'Premise', index: '00' },
   { id: 'proof', label: 'Proof', index: '01' },
   { id: 'work', label: 'Work', index: '02' },

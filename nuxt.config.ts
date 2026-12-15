@@ -66,8 +66,7 @@ export default defineNuxtConfig({
     '@nuxtjs/tailwindcss',
     '@nuxtjs/color-mode',
     '@nuxtjs/google-fonts',
-    '@vueuse/motion/nuxt',
-    'nuxt-icon'
+    '@nuxt/icon'
   ],
   css: [
     '~/assets/css/tailwind.css'

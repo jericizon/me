@@ -22,9 +22,10 @@ const MONTHS: Record<string, string> = {
 }
 
 const periodStartDatetime = (period: string): string | undefined => {
-  const [month, year] = period.split(' - ')[0].split(' ')
+  const [month, year] = (period.split(' - ')[0] ?? '').split(' ')
+  if (!month || !year) return undefined
   const monthNumber = MONTHS[month]
-  return monthNumber && year ? `${year}-${monthNumber}` : undefined
+  return monthNumber ? `${year}-${monthNumber}` : undefined
 }
 
 const pageTitle = 'Jeric Izon - Senior Applied AI & Full-Stack Engineer Resume'

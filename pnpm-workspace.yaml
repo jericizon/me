@@ -2,3 +2,8 @@ allowBuilds:
   '@parcel/watcher': true
   esbuild: true
   vue-demi: true
+overrides:
+  glob@<14.0.6: 14.0.9
+  readdir-glob: 4.0.0
+  # shortcut: node-pre-gyp only uses tar in install/package commands, which @vercel/nft never invokes; drop this once node-pre-gyp releases tar 8 support
+  tar: 8.1.5
