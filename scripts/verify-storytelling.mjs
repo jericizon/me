@@ -36,6 +36,19 @@ const assertGeneratedIncludes = (needle) => {
   }
 }
 
+const assertMobileNavOutsideHeader = (path) => {
+  if (!existsSync(path)) {
+    failures.push(`${path}: file missing (needed for mobile nav structure)`)
+    return
+  }
+  const text = readFileSync(path, 'utf8')
+  const headerClose = text.indexOf('</header>')
+  const mobileNav = text.indexOf('id="mobile-nav"')
+  if (headerClose === -1 || mobileNav === -1 || mobileNav < headerClose) {
+    failures.push(`${path}: mobile nav must render outside the backdrop-filtered header`)
+  }
+}
+
 assertFileIncludes('data/story.ts', "id: 'premise'")
 assertFileIncludes('data/story.ts', "id: 'contact'")
 assertFileIncludes('components/story/StoryProgress.vue', 'storyChapters')
@@ -90,6 +103,13 @@ assertFileIncludes('data/resume.ts', 'additional startup ventures')
 assertFileIncludes('data/resume.ts', 'Built full-stack features with Nuxt.js and React')
 assertFileIncludes('data/resume.ts', "'Nuxt.js', 'React'")
 assertFileExcludes('data/resume.ts', "company: 'Imaginary Ones | Bubio.ai'")
+assertFileIncludes('nuxt.config.ts', "href: '/me/favicon.ico'")
+assertFileIncludes('package.json', 'gh-pages -d .output/public --nojekyll')
+assertFileIncludes('components/layout/AppNavbar.vue', 'fixed inset-x-0 top-16 bottom-0')
+assertFileIncludes('components/layout/AppNavbar.vue', 'overflow-y-auto')
+assertFileIncludes('components/layout/AppNavbar.vue', "matchMedia('(min-width: 1024px)')")
+assertFileIncludes('components/layout/AppNavbar.vue', "addEventListener('change', closeOnDesktop)")
+assertMobileNavOutsideHeader('components/layout/AppNavbar.vue')
 
 if (failures.length) {
   console.error('storytelling verification failed:')

@@ -43,7 +43,7 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#FAFAF9' }
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/x-icon', href: '/me/favicon.ico' },
         { rel: 'canonical', href: 'https://jericizon.github.io/me/' }
       ],
       script: [

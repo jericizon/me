@@ -17,6 +17,17 @@ const onKeydown = (event: KeyboardEvent) => {
   if (event.key === 'Escape') close()
 }
 
+let desktopMedia: MediaQueryList | undefined
+
+const closeOnDesktop = (event: MediaQueryListEvent) => {
+  if (event.matches) close()
+}
+
+onMounted(() => {
+  desktopMedia = window.matchMedia('(min-width: 1024px)')
+  desktopMedia.addEventListener('change', closeOnDesktop)
+})
+
 watch(isOpen, (open) => {
   if (!import.meta.client) return
   document.documentElement.style.overflow = open ? 'hidden' : ''
@@ -28,6 +39,7 @@ onBeforeUnmount(() => {
   if (!import.meta.client) return
   document.documentElement.style.overflow = ''
   window.removeEventListener('keydown', onKeydown)
+  desktopMedia?.removeEventListener('change', closeOnDesktop)
 })
 </script>
 
@@ -100,48 +112,48 @@ onBeforeUnmount(() => {
         </button>
       </div>
     </nav>
-
-    <div
-      v-if="isOpen"
-      id="mobile-nav"
-      class="fixed inset-x-0 top-16 bottom-0 z-40 border-t border-surface-border bg-base lg:hidden"
-    >
-      <nav aria-label="Mobile">
-        <ul class="flex flex-col px-4 py-6 sm:px-6">
-          <li v-for="link in links" :key="link.to">
-            <NuxtLink
-              :to="link.to"
-              class="flex min-h-[44px] items-center border-b border-surface-border/60 py-3 font-display text-lg text-text-primary"
-              @click="close"
-            >
-              {{ link.label }}
-            </NuxtLink>
-          </li>
-        </ul>
-        <div class="flex flex-col gap-3 px-4 pt-4 sm:px-6">
-          <BaseButton to="/#contact" variant="primary" @click="close">
-            Let's Talk
-          </BaseButton>
-          <div class="flex items-center gap-6 pt-2">
-            <a
-              href="https://github.com/jericizon"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="min-h-[44px] text-sm text-text-secondary"
-            >
-              GitHub
-            </a>
-            <NuxtLink
-              to="/resume"
-              class="inline-flex min-h-[44px] items-center gap-1.5 text-sm text-text-secondary"
-              @click="close"
-            >
-              Resume
-              <Icon name="tabler:file-text" class="h-4 w-4" aria-hidden="true" />
-            </NuxtLink>
-          </div>
-        </div>
-      </nav>
-    </div>
   </header>
+
+  <div
+    v-if="isOpen"
+    id="mobile-nav"
+    class="fixed inset-x-0 top-16 bottom-0 z-40 overflow-y-auto border-t border-surface-border bg-base lg:hidden"
+  >
+    <nav aria-label="Mobile">
+      <ul class="flex flex-col px-4 py-6 sm:px-6">
+        <li v-for="link in links" :key="link.to">
+          <NuxtLink
+            :to="link.to"
+            class="flex min-h-[44px] items-center border-b border-surface-border/60 py-3 font-display text-lg text-text-primary"
+            @click="close"
+          >
+            {{ link.label }}
+          </NuxtLink>
+        </li>
+      </ul>
+      <div class="flex flex-col gap-3 px-4 pt-4 sm:px-6">
+        <BaseButton to="/#contact" variant="primary" @click="close">
+          Let's Talk
+        </BaseButton>
+        <div class="flex items-center gap-6 pt-2">
+          <a
+            href="https://github.com/jericizon"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="min-h-[44px] text-sm text-text-secondary"
+          >
+            GitHub
+          </a>
+          <NuxtLink
+            to="/resume"
+            class="inline-flex min-h-[44px] items-center gap-1.5 text-sm text-text-secondary"
+            @click="close"
+          >
+            Resume
+            <Icon name="tabler:file-text" class="h-4 w-4" aria-hidden="true" />
+          </NuxtLink>
+        </div>
+      </div>
+    </nav>
+  </div>
 </template>
