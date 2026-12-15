@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{E as e,F as t,H as n,O as r,S as i,T as a,V as o,f as s,m as c,u as l}from"#entry";var u={class:`mx-auto max-w-6xl px-4 py-24 sm:px-6 lg:px-8`},d={class:`text-sm text-text-secondary`},f=r({__name:`custom-website-development`,async setup(r){let f,p;return[f,p]=o(()=>c(`/`,{replace:!0})),await f,p(),(r,o)=>(t(),a(`div`,u,[i(`p`,d,[o[1]||=e(` This page has moved. `,-1),s(l,{to:`/`,class:`text-accent underline underline-offset-4`},{default:n(()=>[...o[0]||=[e(` Return to the homepage `,-1)]]),_:1})])]))}});export{f as default};
